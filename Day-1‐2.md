@@ -1,4 +1,4 @@
-# Beginner Level Cloud Computing Challenge Day 1-2
+# Cloud Computing Challenge Day 1-2
 
 ![864cf91469102cc31745d946bd608b93](https://github.com/hackerdro/cccBeginnerDay1-2/assets/55811075/9e3376c8-76bc-4836-8dc5-e9cf31a22003)
 
