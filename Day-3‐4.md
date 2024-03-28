@@ -1,8 +1,10 @@
-# Cloud Computing Challenge Day 3-4
+# Cozy Cloud Challenge Day 3-4
 
 For Day 3 and Day 4 of the Cozy Cloud Challenge, we will be learning about Azure Virtual Machines (VMs). We will be going over the types, pricing, and use cases for virtual machines. We will also go over the Regions and Availability zones that we can deploy virtual machines in.
 
-![dsadadsadsadasdsasdsa](https://github.com/hackerdro/CozyCloudChallenge-Beginner/assets/55811075/7a8bea99-3e33-4b60-a8a0-aceaa6d9ca22)
+<p align="center">
+  <img src="https://github.com/hackerdro/CozyCloudChallenge-Beginner/assets/55811075/7a8bea99-3e33-4b60-a8a0-aceaa6d9ca22" />
+</p>
 
 &nbsp;
 
